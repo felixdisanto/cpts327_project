@@ -1,0 +1,14 @@
+test_only_matching_label_is_kept_ignoring_case (test_notes_filter.FilterNotesByLabelTests.test_only_matching_label_is_kept_ignoring_case) ... ok
+test_blank_line_is_skipped (test_notes_filter.ParseNoteLineTests.test_blank_line_is_skipped) ... ok
+test_line_without_separator_is_skipped (test_notes_filter.ParseNoteLineTests.test_line_without_separator_is_skipped) ... ok
+test_note_text_may_contain_pipe_characters (test_notes_filter.ParseNoteLineTests.test_note_text_may_contain_pipe_characters) ... ok
+test_valid_line_is_split_into_label_and_text (test_notes_filter.ParseNoteLineTests.test_valid_line_is_split_into_label_and_text) ... ok
+test_order_of_notes_is_preserved (test_notes_filter.RepeatedNotesTests.test_order_of_notes_is_preserved) ... ok
+test_repeated_notes_are_all_kept (test_notes_filter.RepeatedNotesTests.test_repeated_notes_are_all_kept) ... ok
+test_sample_file_filtered_by_note_keeps_both_hello_lines (test_notes_filter.RepeatedNotesTests.test_sample_file_filtered_by_note_keeps_both_hello_lines) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.003s
+
+OK
+exit code: 0

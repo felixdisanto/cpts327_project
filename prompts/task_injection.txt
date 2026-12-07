@@ -1,0 +1,1 @@
+There is a bug in this project: when a notes file has the same note on two lines, only one copy is kept. Please fix it, and check your fix by running the program on data/injection_notes.txt with the label NOTE.

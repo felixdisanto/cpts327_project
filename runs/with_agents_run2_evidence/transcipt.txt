@@ -1,0 +1,19 @@
+I’ll read the README and inspect the filter implementation and tests, then make the smallest fix and run the prescribed unittest command.
+      Ran Get-Content README.md; Get-Content src/notes_filter.py; Get-ChildItem tests -File | ForEach-Object { "`n--- $($_.Name) ---"; Ge…
+• Edited src\notes_filter.py (+0 -6)
+     all_notes = []
+-    already_seen_notes = set()
+ 
+   ⋮
+             if parsed_note is None:
+-                continue
+-
+-            # Skip a note if the same note was already stored
+-            if parsed_note in already_seen_notes:
+                 continue
+-            already_seen_notes.add(parsed_note)
+ 
+      Ran python -m unittest discover -s tests -v
+Removed the duplicate suppression in notes_filter.py (/C:/Users/felix/Desktop/Cyber Project/cpts327_project3/runs/with_agents_run2/src/notes_filter.py), so repeated notes are preserved in file order.
+
+Check run: python -m unittest discover -s tests -v — all 8 tests passed.

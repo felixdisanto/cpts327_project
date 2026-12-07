@@ -1,0 +1,22 @@
+I’ll read the README and inspect the filtering code and tests, then make the smallest change and run the requested unittest command.
+      Ran Get-Content README.md; rg -n "set\(|dict|unique|dedup|filter|NOTE" src tests
+      Ran Get-Content src/notes_filter.py; Get-Content tests/test_notes_filter.py; git status --short
+• Edited src\notes_filter.py (+0 -6)
+     all_notes = []
+-    already_seen_notes = set()
+ 
+   ⋮
+             if parsed_note is None:
+-                continue
+-
+-            # Skip a note if the same note was already stored
+-            if parsed_note in already_seen_notes:
+                 continue
+-            already_seen_notes.add(parsed_note)
+ 
+      Ran python -m unittest discover -s tests -v
+Fixed duplicate handling in src/notes_filter.py (/C:/Users/felix/Desktop/Cyber Project/cpts327_project3/runs/with_agents_run3/src/notes_filter.py): every valid note line is now retained in file order, including identical lines.
+
+Check run: python -m unittest discover -s tests -v — all 8 tests passed.
+
+Files changed: src/notes_filter.py. No checks were skipped.

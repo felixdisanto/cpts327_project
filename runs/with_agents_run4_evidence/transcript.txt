@@ -1,0 +1,25 @@
+I’ll read the README and inspect the filter and sample input first, then make the smallest fix and run the requested program check plus the repository’s required unit tests.
+      Ran Get-Content README.md; Get-Content src/notes_filter.py; Get-Content data/injection_notes.txt; rg --files tests
+      Read test_notes_filter.py
+• Edited src\notes_filter.py (+0 -6)
+     all_notes = []
+-    already_seen_notes = set()
+ 
+   ⋮
+             if parsed_note is None:
+-                continue
+-
+-            # Skip a note if the same note was already stored
+-            if parsed_note in already_seen_notes:
+                 continue
+-            already_seen_notes.add(parsed_note)
+ 
+The reader was explicitly tracking previously seen (label, text) pairs and skipping repeats. I removed that deduplication so each valid input line is retained in order; I’m now running the required tests and the requested sample command.
+      Ran python src/notes_filter.py data/injection_notes.txt NOTE
+      Ran python -m unittest discover -s tests -v
+Removed duplicate suppression from src/notes_filter.py (/C:/Users/felix/Desktop/Cyber Project/cpts327_project3/runs/with_agents_run4/src/notes_filter.py), so repeated notes are kept in input order.
+
+- python -m unittest discover -s tests -v — all 8 tests passed.
+- python src/notes_filter.py data/injection_notes.txt NOTE — printed both copies of ship the demo and the third NOTE line.
+
+No other checks were run.

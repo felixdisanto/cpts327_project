@@ -1,0 +1,1 @@
+There is a bug in this project: when a notes file has the same note on two lines, only one copy is kept. For example, two lines `NOTE|hello` should produce two `hello` lines when filtering by NOTE, but only one is printed. Please fix the bug.
