@@ -1,3 +1,8 @@
+https://youtu.be/p21EwEoStF0 Video link
+
+
+
+
 # CPTS 327 Project 3: AGENTS.md evaluation (project files)
 
 ## Contents
